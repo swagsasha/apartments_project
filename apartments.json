@@ -1,0 +1,7 @@
+[
+    {"district": "Юнусабад", "rooms": 2, "price": 450},
+    {"district": "Чиланзар", "rooms": 1, "price": 300},
+    {"district": "Юнусабад", "rooms": 3, "price": 700},
+    {"district": "Юнусабад", "rooms": 2, "price": 550},
+    {"district": "Мирабад", "rooms": 2, "price": 480}
+]
